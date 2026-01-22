@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "107974713703",
+    "project_id": "cricket-score-tracker-23e86",
+    "storage_bucket": "cricket-score-tracker-23e86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107974713703:android:eabc0abbad65723124cfc2",
+        "android_client_info": {
+          "package_name": "com.example.score_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "107974713703-kciqvrd67kmiadj32dg14u522o1bh08h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.score_tracker",
+            "certificate_hash": "195980c1b5ddae63fee1325256dd2ec049c1d52c"
+          }
+        },
+        {
+          "client_id": "107974713703-kjrd591h1k8tu7qh6hu4j4usc7tb4g3l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMyDy9MaXu5vAbhXbs-39qeRba_VeUirA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "107974713703-kjrd591h1k8tu7qh6hu4j4usc7tb4g3l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
